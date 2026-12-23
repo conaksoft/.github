@@ -46,11 +46,11 @@ Free for personal and non-commercial use under the PolyForm Noncommercial Licens
 | Project | |
 |---|---|
 | [**ZyDisk**](https://github.com/conaksoft/zydisk) | Mount SFTP, FTP/FTPS and S3 storage as native drives in macOS Finder. No macFUSE, no kernel extensions, no password prompts. |
-| [**ZyManager**](https://github.com/conaksoft/zymanager) | Storage and memory manager for developers on macOS. Safely cleans Xcode, Gradle, npm and Flutter caches and stale project dependencies, uninstalls apps with their leftovers, and monitors RAM and swap from the menu bar. |
+| [**ZyManager**](https://github.com/conaksoft/zymanager) | Task manager and storage cleaner for macOS, written in Rust. Shows what uses the CPU, memory, disk, network and GPU, ends or suspends tasks, manages startup apps and services, safely cleans developer caches and stale project dependencies, and uninstalls apps with their leftovers. |
 
 ### Toolkit
 
-`Swift` `Kotlin` `Flutter` `React Native` `Unity` `C#` `React` `Next.js` `TypeScript` `Node.js` `PHP` `Laravel` `Firebase` `MySQL` `Figma`
+`Swift` `Rust` `Kotlin` `Flutter` `React Native` `Unity` `C#` `React` `Next.js` `TypeScript` `Node.js` `PHP` `Laravel` `Firebase` `MySQL` `Figma`
 
 ---
 
